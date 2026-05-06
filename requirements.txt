@@ -1,0 +1,16 @@
+# --- Core Testing Framework ---
+pytest==8.1.1
+playwright==1.42.0
+pytest-playwright==0.4.4
+
+# --- Configuration & Data Handling ---
+# Keeps your environment variables and JSON data handling robust
+python-dotenv==1.0.1
+
+# --- Reporting & Debugging ---
+# Generates the visual HTML reports for your QA managers
+pytest-html==4.1.1
+
+# --- BrowserStack Support ---
+# Required for your cross-browser cloud execution
+browserstack-local==1.2.2

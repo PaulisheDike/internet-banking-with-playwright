@@ -1,0 +1,15 @@
+{
+  "base_url": "https://appsgw.stanbicibtc.com:6443/auth/login",
+  "users": {
+    "requester": { "id": "LAWRENCEMADUAGWU", "pass": "Test@1234", "token": "111111" },
+    "approver": { "id": "JOSEPHONYEBU", "pass": "Test@1234", "token": "111111" }
+  },
+  "accounts": {
+    "stanbic": "9202314303",
+    "other": "1701130656",
+    "at_ease": "9068109953"
+  },
+  "banks": {
+    "other_bank": "Providus Bank"
+  }
+}
